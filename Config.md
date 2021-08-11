@@ -199,7 +199,7 @@ This is the message the player will get to see when he's trying to join the serv
 ```
 
 ### Cache Status
-When enabled Ultraviolet will cache the status of a server for the given time of `"cacheUpdateCooldown"`. This status will be used to send to players when they send a status request to this server. By default this is set to `false`
+When enabled Ultraviolet will cache the status of a server for the given time of `"cacheUpdateCooldown"`. This status will be used to send to players when they send a status request to this server. By default this is set to `true`
 ```
 "cacheStatus": true
 ```
