@@ -26,7 +26,9 @@
     "acceptProxyProtocol": false,
     "enablePrometheus": true,
     "prometheusBind": ":9100",
-    "apiBind": "127.0.0.1:9090"
+    "apiBind": "127.0.0.1:9090", 
+    "useTableflip": true,
+    "pidFile": "/etc/ultraviolet/uv.pid"
 }
 ```
 
@@ -76,9 +78,21 @@ When prometheus has been turned on, this will be used as listen address to recei
 ```
 
 ### Api Bind
-This is the listen address ultraviolet will use for its api, even when you dont wanna use it externally it is still required to run certain commands liek reload. By default this is `"127.0.0.1:9090"`. 
+This is the listen address ultraviolet will use for its api, even when you dont wanna use it externally it is still required to run certain commands like reload. By default this is `"127.0.0.1:9090"`. 
 ```
 "apiBind": "127.0.0.1:9090"
+```
+
+### Tableflip usage
+Turn it on or off. On by default if youre not on windows or are running it in docker, in both cases it will be turned off. 
+```
+ "useTableflip": true
+```
+
+### PID file path
+Set the location of the pid file which will be used when Tableflip is turned on. When left empty it will use the main config folder as location.
+```
+"pidFile": "/etc/ultraviolet/uv.pid"
 ```
 
 # Server config 
