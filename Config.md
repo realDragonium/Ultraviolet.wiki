@@ -117,7 +117,7 @@ These are the config values which are necessary to use the config
     "useRealIPv2.5": false,
     "realIPKeyPath": "",
     "sendProxyProtocol": false,
-    "disconnectMessage": "Sorry, but the server is offline.",
+    "disconnectMessage": "{\"text\": \"Sorry, but the server is offline.\"}",
     "cacheStatus": true,
     "validProtocol": 755,
     "cacheUpdateCooldown": "5s",
@@ -129,7 +129,7 @@ These are the config values which are necessary to use the config
     "rateLimit": 5,
     "rateCooldown": "4s",
     "banListCooldown": "5m",
-    "reconnectMsg": "Please reconnect to verify yourself",
+    "reconnectMsg": "{\"text\": \"Please reconnect to verify yourself.\"}",
     "stateUpdateCooldown": "10s"
 }
 ```
@@ -209,7 +209,7 @@ This is the status which will get send to the client when its requesting the sta
 ### Disconnect Message
 This is the message the player will get to see when he's trying to join the server but the server is offline. By default this message is `"Server  is offline"`.
 ```
-"disconnectMessage": "Youre not blocked, we're just busy!"
+"disconnectMessage": "{\"text\": \"Youre not blocked, we're just busy!\"}"
 ```
 
 ### Cache Status
@@ -251,7 +251,7 @@ The time put an ip on the ban list when the same ip joined again with a differen
 ### Verify message
 The message players will be shown when they're trying to a server which is over the rateLimit within the given timeframe. The default value is `"Please reconnect to verify yourself"`.
 ```
-"reconnectMsg": "Please reconnect to verify yourself" 
+"reconnectMsg": "{\"text\": \"Please reconnect to verify yourself.\"}"
 ```
 
 ### State Update Time
